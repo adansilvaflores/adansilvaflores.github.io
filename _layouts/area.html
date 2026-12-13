@@ -1,0 +1,31 @@
+---
+layout: default
+---
+<article class="post area-page">
+
+<div class="area-header">
+<img src="/images/icons/{{ page.icon }}.svg" alt="" width="88" height="88">
+<div>
+<p class="post-meta">Research area</p>
+<h1>{{ page.title }}</h1>
+</div>
+</div>
+
+{{ content }}
+
+</article>
+
+<section>
+<h2>Other research areas</h2>
+<div class="areas-grid areas-grid-small">
+{% assign areas = site.pages | where: "layout", "area" | sort: "order" %}
+{% for a in areas %}{% if a.url != page.url %}
+<a class="area-card" href="{{ a.url }}">
+<img src="/images/icons/{{ a.icon }}.svg" alt="" width="48" height="48">
+<span>{{ a.title }}</span>
+</a>
+{% endif %}{% endfor %}
+</div>
+</section>
+
+<p><a href="/">← Back to home</a></p>

@@ -94,3 +94,70 @@ footer{
     font-size:14px;
     text-align:center;
 }
+
+/* Research areas */
+.areas-intro{
+    color:#666;
+    margin-top:-6px;
+}
+
+.areas-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:14px;
+    margin-top:14px;
+}
+
+.area-card{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:10px;
+    padding:18px 10px;
+    border:1px solid #e3eef5;
+    border-radius:12px;
+    background:#fafcfd;
+    text-decoration:none;
+    font-weight:bold;
+    text-align:center;
+    transition:transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+}
+
+.area-card:hover,
+.area-card:focus-visible{
+    transform:translateY(-3px);
+    box-shadow:0 6px 16px rgba(27,79,114,.15);
+    border-color:#7fb3d5;
+}
+
+.areas-grid-small{
+    grid-template-columns:repeat(5,1fr);
+}
+
+.areas-grid-small .area-card{
+    padding:12px 6px;
+    font-size:13px;
+}
+
+.area-header{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+.area-header h1{
+    margin:0;
+}
+
+.area-header .post-meta{
+    margin:0 0 4px;
+}
+
+@media (max-width:600px){
+    .areas-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+    .areas-grid-small{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
